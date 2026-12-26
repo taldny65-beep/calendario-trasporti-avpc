@@ -1,0 +1,23 @@
+
+{
+  "name": "Calendario Trasporti AVPC Ferrara",
+  "short_name": "AVPC Trasporti",
+  "description": "Calendario Trasporti - Associazione Volontari Protezione Civile Ferrara ODV",
+  "start_url": "/calendario-trasporti-avpc/",
+  "scope": "/calendario-trasporti-avpc/",
+  "display": "standalone",
+  "background_color": "#f1f5f9",
+  "theme_color": "#174f86",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
